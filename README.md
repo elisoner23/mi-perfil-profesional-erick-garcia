@@ -22,3 +22,5 @@ Aplicación móvil diseñada para la administración integral de clínicas veter
 * **Correo electrónico:** [egelisoner@gmail.com](egelisoner@gmail.com)
 
 "La tecnología es solo una herramienta. En términos de motivar a los estudiantes y lograr que trabajen juntos, el maestro es el recurso más importante."
+---
+es la nueva era
